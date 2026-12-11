@@ -1,13 +1,13 @@
 {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "description": "AgentVet (av), StackVet's companion: says what the records show an AI coding tool did while it built an app, and plainly what it could not see.",
     "homepage": "https://github.com/abbyshade111/StackVet",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/abbyshade111/StackVet/releases/download/v0.3.1/av-0.3.1-windows-x86_64.zip",
-            "hash": "33c8720fd809be729c8161b7ab55229d52e9de14ef10a1f87e01bbda2b35c2fb",
-            "extract_dir": "av-0.3.1-windows-x86_64"
+            "url": "https://github.com/abbyshade111/StackVet/releases/download/v0.4.0/av-0.4.0-windows-x86_64.zip",
+            "hash": "1e94a4830a9e50323c1defb2729acf590c17509718f0d3e0dd1820d64d869949",
+            "extract_dir": "av-0.4.0-windows-x86_64"
         }
     },
     "bin": [
