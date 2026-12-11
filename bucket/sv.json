@@ -1,13 +1,13 @@
 {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "description": "StackVet: checks an app, written in any language, against the OWASP security standards, and says plainly what it checked and what it did not.",
     "homepage": "https://github.com/abbyshade111/StackVet",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/abbyshade111/StackVet/releases/download/v0.3.1/sv-0.3.1-windows-x86_64.zip",
-            "hash": "32b2c6b0c91fb6f971775ba963619e789a922278ecb154478dab02906e6c29a5",
-            "extract_dir": "sv-0.3.1-windows-x86_64"
+            "url": "https://github.com/abbyshade111/StackVet/releases/download/v0.4.0/sv-0.4.0-windows-x86_64.zip",
+            "hash": "d3031ba7eca574ead242a01aad0362ec906b4f11568613c9b49cd297e2f0d94e",
+            "extract_dir": "sv-0.4.0-windows-x86_64"
         }
     },
     "bin": [
